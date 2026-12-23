@@ -14,15 +14,9 @@ app.get("/", (req, res) => {
     res.send("Api gateway running");
 });
 
-// Google OAuth - direct browser redirect, cannot be proxied
-app.get("/api/business/google", (req, res) => {
-    res.redirect(`${process.env.BUSINESS_SERVICE_URL}/google`);
-});
-
-app.get("/api/business/google/callback", (req, res) => {
-    res.redirect(`${process.env.BUSINESS_SERVICE_URL}/google/callback?${new URLSearchParams(req.query)}`);
-});
-
+// Google OAuth routes (/api/business/google and /google/callback) are proxied below
+// so business-service's 302 redirect to Google passes back to the browser without
+// exposing internal Kubernetes Service URLs.
 app.use(
     "/api/business",
     createProxyMiddleware({
