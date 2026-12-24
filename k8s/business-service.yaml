@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: business-service
-          image: ACR_LOGIN_SERVER/business-service:latest
+          image: rankreviewacr901.azurecr.io/business-service:latest
           ports:
             - containerPort: 5001
           env:

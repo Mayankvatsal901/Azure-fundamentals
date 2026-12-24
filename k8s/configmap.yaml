@@ -12,4 +12,4 @@ data:
 
   # Public browser URL (updated once AKS LoadBalancer gives us a Public IP)
   # Nginx serves the React app and proxies /api/* on this same origin.
-  PUBLIC_BASE_URL: "http://localhost"
+  PUBLIC_BASE_URL: "http://20.239.105.89"

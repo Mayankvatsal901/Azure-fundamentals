@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: ai-service
-          image: ACR_LOGIN_SERVER/ai-service:latest
+          image: rankreviewacr901.azurecr.io/ai-service:latest
           ports:
             - containerPort: 5003
           env:

@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: apigateway
-          image: ACR_LOGIN_SERVER/apigateway:latest
+          image: rankreviewacr901.azurecr.io/apigateway:latest
           ports:
             - containerPort: 5000
           env:

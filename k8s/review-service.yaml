@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: review-service
-          image: ACR_LOGIN_SERVER/review-service:latest
+          image: rankreviewacr901.azurecr.io/review-service:latest
           ports:
             - containerPort: 5002
           env:
